@@ -1,0 +1,46 @@
+body {
+    background-image: url("Poutine.jpeg");
+    background-size: cover;
+    background-position: center;
+}
+
+h1 {
+    color: rgb(138, 240, 55);
+    font-size: 200%;
+}
+
+p {
+    font-size: 160%;
+    color: rgb(118, 228, 27);
+}
+
+h2 {
+    color: rgb(49, 163, 21);
+    font-size: 200%;
+}
+
+h3 {
+    color: rgb(62, 170, 48);
+    font-size: 200%;
+}
+
+h4 {
+    color: rgb(45, 180, 33);
+    font-size: 200%;
+}
+
+.pied {
+    text-align: center;
+    font-size: 160%;
+    color: rgb(80, 199, 25);
+}
+
+nav {
+    background-color: rgb(69, 186, 240);
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.contenu {
+    color: #3bee24;
+}

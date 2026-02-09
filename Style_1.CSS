@@ -1,0 +1,25 @@
+
+h1 {
+    color: rgb(8, 8, 8);
+    font-size: 200%;
+    text-align: center;
+}
+p {
+    font-size: 160%;
+    color: rgb(7, 8, 8);
+}
+.Logo {
+    text-align: right;
+}
+h1:hover {
+    background-color: rgb(177, 26, 26);
+    padding: 50%;
+    margin: 50%;
+    border-radius: 50%;
+}
+nav {
+    background-color: rgb(67, 200, 209);
+    border-radius: 10px;
+    padding: 7px;
+    margin-bottom: 20px;
+}

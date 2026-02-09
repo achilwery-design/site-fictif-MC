@@ -1,0 +1,18 @@
+nav {
+    background-color: rgb(69, 219, 230);
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+h1 {
+    color: rgb(8, 8, 8);
+    font-size: 200%;
+    text-align: center;
+}
+body { 
+    background-image: url("terre.jpeg");
+    background-size: cover;
+}
+p {
+    background-color: rgb(106, 221, 30);
+}
